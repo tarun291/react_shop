@@ -2,7 +2,7 @@ import './ContactInfo.css'
 
 function ContactInfo() {
   // You can update this contact number
-  const contactNumber = "+1 (555) 123-4567"
+  const contactNumber = "+91-9027126860"
 
   return (
     <div className="contact-info">
